@@ -76,7 +76,8 @@ Objetivo: [tirar uma ideia do papel].
 
 ### Configure
 
-> _Cole o print do DIO Agent se apresentando._
+<img width="729" height="626" alt="image" src="https://github.com/user-attachments/assets/63b51ba8-3111-47b9-b6dd-a8519224502c" />
+
 
 **Pergunta:** "Oi! Quem é você e como pode me ajudar nos meus estudos na DIO?"
 
