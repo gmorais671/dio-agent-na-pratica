@@ -74,24 +74,71 @@ Objetivo: [tirar uma ideia do papel].
 
 ## Minha entrega
 
-Edite este README pelo lápis, role até aqui e cole (Ctrl+V) um print de cada passo, sem dados pessoais.
-
 ### Configure
 
-_Cole o print do DIO Agent se apresentando._
+> _Cole o print do DIO Agent se apresentando._
+
+**Pergunta:** "Oi! Quem é você e como pode me ajudar nos meus estudos na DIO?"
+
+**Resposta (resumo):** O DIO Agent se apresentou como mentor de tecnologia focado em ajudar estudantes a aprender com autonomia (sem entregar respostas prontas para copiar). Listou as frentes de apoio: montar plano de estudos, destravar desafios com dicas passo a passo, explicar conceitos de forma simples, pesquisar novidades atualizadas, revisar portfólio/GitHub e orientar na Carreira AI Builder. Terminou perguntando em que momento dos estudos na DIO eu estou hoje.
+
+---
 
 ### Estudar
 
-_Cole o print da explicação._
+> _Cole o print da explicação._
+
+**Pergunta:** "Me explica o que é uma skill e um harness no contexto de um agente de IA. Meu nível: uso IA no dia a dia e crio softwares e planejamentos, mas nunca configurei um agente."
+
+**Resposta (resumo):**
+- **Harness** é o ambiente de execução que envolve o modelo de IA (gerencia conversa, lê arquivos, oferece ferramentas e controla permissões e o ciclo de execução).
+- **Skill** é um guia/procedimento reutilizável em texto (geralmente Markdown) que ensina *como* executar uma tarefa específica dentro do harness.
+- **Analogia:** modelo = cérebro; harness = chassi/runtime; skill = playbook ou SOP.
+- **Exemplo concreto:** no próprio DIO Agent, o harness (ex.: Antigravity, Claude Code, Cursor) lê o `AGENTS.md` e carrega a skill `skills/explain-concept/SKILL.md` quando o estudante pede uma explicação.
+- **Enganos comuns:** achar que a skill funciona sozinha sem harness, confundir skill com prompt pontual ou achar que trocar o agente exige sempre trocar o modelo.
+
+---
 
 ### Praticar
 
-_Cole o print da dica que destravou você._
+> _Cole o print da dica que destravou você._
+
+**Contexto:** Desafio de Código em JavaScript para somar todos os números de 1 até `N`. O código imprimia apenas o último número:
+
+```javascript
+let n = parseInt(gets());
+let soma = 0;
+for (let i = 1; i <= n; i++) {
+  soma = i;
+}
+print(soma);
+```
+
+**Dica recebida (sem resposta pronta):** O agente confirmou que a estrutura (`gets()`, inicialização de `soma`, laço `for` e `print(soma)`) estava certa e aplicou duas dicas graduais:
+- **Conceito:** diferença entre *substituir* o valor de uma variável e *acumular* valores nela.
+- **Direção:** focar apenas na linha dentro do `for` e fazer um teste mental com `n = 3` para observar o que acontece com o valor que já estava guardado em `soma` a cada volta.
+
+---
 
 ### Planejar
 
-_Cole o print do seu plano de estudos._
+> _Cole o print do seu plano de estudos._
+
+**Objetivo informado:**
+- **Trilha:** AI Builder
+- **Prazo:** 8 semanas
+- **Nível:** Intermediário
+- **Tempo disponível:** 1 hora por dia, de segunda a sexta (5 h/semana = 40 h totais)
+- **Momento atual:** reta final da Formação de base **Inteligência Artificial na Prática** (falta o último curso ou pouco a mais).
+
+**Encaminhamento na conversa:**
+- O agente apresentou a estrutura da Carreira AI Builder (a base *Inteligência Artificial na Prática* + as três Formações: *Inteligência Artificial Aplicada a Negócios*, *Desenvolvimento de SaaS com IA e Claude Code* e *Formação Avançada em Orquestração de Agentes de IA*).
+- Pelo perfil (intermediário e cria softwares), recomendou **Desenvolvimento de SaaS com IA e Claude Code** como próximo passo.
+- Também pesquisou o histórico de volta às aulas EAD do Centro Paula Souza (2024: início de fevereiro; 2025: 10/02; 2026: 09/02) e as datas do Carnaval de 2027 (8 a 10/02), confirmando a janela de ~8 a 9 semanas antes do retorno após o Carnaval para executar o plano.
+- **Próximo passo pendente:** escolher a Formação específica da Carreira AI Builder para gerar o cronograma semana a semana com os módulos reais.
+
+---
 
 ### Como foi para você
 
-_Conte em poucas linhas como foi usar o DIO Agent pela primeira vez._
+Excelente, gostei bastante da primeira impressão que tive e pretendo testar algumas coisas referentes a planejamento de carreira com ele.
