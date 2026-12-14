@@ -87,7 +87,8 @@ Objetivo: [tirar uma ideia do papel].
 
 ### Estudar
 
-> _Cole o print da explicação._
+<img width="720" height="553" alt="image" src="https://github.com/user-attachments/assets/c3d172ef-0456-4fbf-be56-6a19eee0bb58" />
+
 
 **Pergunta:** "Me explica o que é uma skill e um harness no contexto de um agente de IA. Meu nível: uso IA no dia a dia e crio softwares e planejamentos, mas nunca configurei um agente."
 
@@ -123,7 +124,8 @@ print(soma);
 
 ### Planejar
 
-> _Cole o print do seu plano de estudos._
+<img width="723" height="525" alt="image" src="https://github.com/user-attachments/assets/b2d0c728-1dba-4631-94be-ba3b24ca8005" />
+
 
 **Objetivo informado:**
 - **Trilha:** AI Builder
